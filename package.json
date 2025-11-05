@@ -1,0 +1,27 @@
+{
+  "name": "inngest-node",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "inngest:dev": "npx inngest-cli@latest dev -u http://localhost:3300/api/inngest",
+    "dev:all": "concurrently \"npm run dev\" \"npm run inngest:dev\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@hono/node-server": "^1.19.5",
+    "@prisma/client": "^6.18.0",
+    "hono": "^4.10.4",
+    "inngest": "^3.44.4",
+    "prisma": "^6.18.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
